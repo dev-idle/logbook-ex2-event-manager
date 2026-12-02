@@ -38,7 +38,7 @@ Start and end times were added to the brief's fields at the lecturer's request.
 
 - The start list opens at 06:00. Choosing a start fills in the end an hour
   later if no end is chosen yet, and changing the start keeps the length.
-- An end at or before the start is on the next day, so an event can run past
+- An end before the start is on the next day, so an event can run past
   midnight. The card marks that end time with +1.
 
 ## Module brief
@@ -57,7 +57,7 @@ result, a Toast after saving, and a DatePickerDialog in a DialogFragment [4].
 
 ## Build and run
 
-- Android Studio with its bundled JDK, AGP 9.4.1 and Gradle 9.6.0.
+- Android Studio with its bundled JDK, AGP 9.5.3 and Gradle 9.6.0.
 - minSdk 33, targetSdk 37, Java 11.
 - Tested on a Pixel 7 Pro emulator running API 33.
 

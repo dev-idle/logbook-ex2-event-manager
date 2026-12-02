@@ -1,6 +1,7 @@
 package com.comp1786.logbook.eventmanager;
 
 import android.content.Intent;
+import android.graphics.Rect;
 import android.os.Bundle;
 import android.text.Editable;
 import android.text.TextUtils;
@@ -282,6 +283,9 @@ public class AddEventActivity extends AppCompatActivity {
         for (TextInputLayout layout : allLayouts()) {
             if (layout.getError() != null) {
                 layout.getEditText().requestFocus();
+                // A field that already has the focus would not scroll into view by itself.
+                layout.requestRectangleOnScreen(
+                        new Rect(0, 0, layout.getWidth(), layout.getHeight()));
                 return;
             }
         }

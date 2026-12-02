@@ -95,9 +95,15 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onStart() {
         super.onStart();
-        opening = false;
         // States and countdowns depend on the current time, so they are worked out on each start.
         showEvents();
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        // Reset here, as going back quickly resumes this screen without starting it again.
+        opening = false;
     }
 
     @Override
